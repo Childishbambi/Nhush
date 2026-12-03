@@ -1,0 +1,39 @@
+# Dotfiles and local tooling
+.*
+!.gitignore
+!.gitkeep
+!/.gitattributes
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+graphify-out/
+impeccable/
+/DESIGN.md
+/PRODUCT.md
+
+# Python and local builds
+__pycache__/
+*.py[cod]
+*.egg-info/
+/software/**/build/
+/software/**/dist/
+/software/**/venv/
+
+# Recordings and experiment outputs
+/data/*
+!/data/README.md
+!/data/examples/
+/software/training/**/checkpoints/
+/software/training/**/runs/
+/software/training/**/wandb/
+/software/training/**/mlruns/
+
+# KiCad personal state and backups
+*.kicad_prl
+~*.lck
+*-backups/
+fp-info-cache
+
+# Windows metadata
+Thumbs.db
+Desktop.ini
