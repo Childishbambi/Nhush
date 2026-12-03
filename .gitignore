@@ -23,10 +23,6 @@ __pycache__/
 /data/*
 !/data/README.md
 !/data/examples/
-/software/training/**/checkpoints/
-/software/training/**/runs/
-/software/training/**/wandb/
-/software/training/**/mlruns/
 
 # KiCad personal state and backups
 *.kicad_prl
